@@ -24,8 +24,6 @@ export class CaptionRenderer {
     this.ctx.font = `${style.font.weight} ${style.font.size}px ${style.font.family}`;
     const maxWidth = imgWidth - style.padding.left - style.padding.right;
     const lines = this.wrapText(text, maxWidth);
-    const fontSize = style.font.size;
-    const lineHeight = fontSize + 4; // 简化的行高
 
     let canvasHeight: number;
 
@@ -90,7 +88,7 @@ export class CaptionRenderer {
 
     // 绘制文字
     if (text.trim()) {
-      this.drawText(lines, style, imgWidth, imgHeight, maxWidth, lineHeight);
+      this.drawText(lines, style, imgWidth, imgHeight, maxWidth);
     }
   }
 
@@ -130,8 +128,7 @@ export class CaptionRenderer {
     style: CaptionStyle,
     imgWidth: number,
     imgHeight: number,
-    maxWidth: number,
-    lineHeight: number
+    maxWidth: number
   ): void {
     this.ctx.font = `${style.font.weight} ${style.font.size}px ${style.font.family}`;
     this.ctx.textBaseline = 'top';

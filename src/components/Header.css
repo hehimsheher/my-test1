@@ -1,0 +1,47 @@
+.app-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 24px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.app-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.title-icon {
+  font-size: 32px;
+}
+
+.app-description {
+  font-size: 14px;
+  opacity: 0.9;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .app-header {
+    padding: 16px 0;
+  }
+
+  .app-title {
+    font-size: 22px;
+  }
+
+  .app-description {
+    font-size: 13px;
+  }
+}

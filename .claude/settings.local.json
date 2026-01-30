@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(openspec new:*)",
+      "Bash(openspec status:*)",
+      "Bash(openspec instructions proposal:*)",
+      "Bash(openspec instructions:*)",
+      "Bash(openspec list:*)",
+      "Bash(npm create:*)",
+      "Bash(wmic:*)",
+      "Bash(npm cache clean:*)",
+      "Skill(openspec-apply-change)",
+      "Bash(npx create-vite@latest:*)",
+      "Bash(npm install)",
+      "Bash(npm run build)",
+      "Bash(npm run dev)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nfeat: 实现图片字幕生成器\n\n- 使用 Vite + React + TypeScript 构建\n- 图片上传功能（支持拖拽、格式验证、大小限制）\n- 字幕编辑器（多行输入、字符计数、限制）\n- 样式编辑器（字体、颜色、对齐、阴影、预设主题）\n- Canvas 渲染核心（实时预览、60fps优化、缩放控制）\n- 导出功能（PNG/JPEG、可调质量、历史记录）\n- 第一行字幕覆盖图片底部，第二行及以后在扩展区域显示\n- 扩展区域背景从原图底部截取拉伸\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
